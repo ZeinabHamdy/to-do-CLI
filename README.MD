@@ -1,13 +1,7 @@
-# ET3 Internship Technical Assignment - Command-Line To-Do App
+# Command-Line To-Do App
 
-## Overview
-This project is a technical assignment for the ET3 Software Development Internship.  
+## Overview 
 It is a command-line To-Do application written in Python that allows users to manage their daily tasks efficiently. The tasks are stored persistently in a JSON file.
-
----
-
-## Option Chosen
-**Option 2 – Command-Line To-Do App**
 
 ---
 
